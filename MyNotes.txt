@@ -1,0 +1,5 @@
+1.Box - Sizing (CSS property): It defines how the width and height of an element are calculated. It controls whether the element's padding and border are included inside its dimensions or added outside.
+
+    2 values : border-box (padding and border included in the height that we assigin) & content-box (padding and border are add in addition to the height assigned to the element)
+
+2.
